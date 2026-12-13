@@ -1,0 +1,67 @@
+{
+  "rows" : 6,
+  "cols" : 12,
+  "exitA" : "EAST@3",
+  "exitB" : "WEST@4",
+  "vehicles" : [ {
+    "id" : "A",
+    "length" : 2,
+    "orientation" : "HORIZONTAL",
+    "at" : "a3",
+    "role" : "HERO_A"
+  }, {
+    "id" : "B",
+    "length" : 2,
+    "orientation" : "HORIZONTAL",
+    "at" : "k4",
+    "role" : "HERO_B"
+  }, {
+    "id" : "C",
+    "length" : 3,
+    "orientation" : "VERTICAL",
+    "at" : "d1",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "D",
+    "length" : 2,
+    "orientation" : "VERTICAL",
+    "at" : "g2",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "E",
+    "length" : 3,
+    "orientation" : "HORIZONTAL",
+    "at" : "e1",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "F",
+    "length" : 2,
+    "orientation" : "HORIZONTAL",
+    "at" : "i5",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "G",
+    "length" : 3,
+    "orientation" : "VERTICAL",
+    "at" : "j1",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "H",
+    "length" : 2,
+    "orientation" : "HORIZONTAL",
+    "at" : "b6",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "I",
+    "length" : 2,
+    "orientation" : "VERTICAL",
+    "at" : "h4",
+    "role" : "OBSTACLE"
+  }, {
+    "id" : "J",
+    "length" : 3,
+    "orientation" : "HORIZONTAL",
+    "at" : "f6",
+    "role" : "OBSTACLE"
+  } ]
+}

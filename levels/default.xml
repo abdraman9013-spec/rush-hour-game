@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<board cols="12" exitA="EAST@3" exitB="WEST@4" rows="6">
+  <vehicle at="a3" id="A" length="2" orientation="HORIZONTAL" role="HERO_A"/>
+  <vehicle at="k4" id="B" length="2" orientation="HORIZONTAL" role="HERO_B"/>
+  <vehicle at="d1" id="C" length="3" orientation="VERTICAL" role="OBSTACLE"/>
+  <vehicle at="g2" id="D" length="2" orientation="VERTICAL" role="OBSTACLE"/>
+  <vehicle at="e1" id="E" length="3" orientation="HORIZONTAL" role="OBSTACLE"/>
+  <vehicle at="i5" id="F" length="2" orientation="HORIZONTAL" role="OBSTACLE"/>
+  <vehicle at="j1" id="G" length="3" orientation="VERTICAL" role="OBSTACLE"/>
+  <vehicle at="b6" id="H" length="2" orientation="HORIZONTAL" role="OBSTACLE"/>
+  <vehicle at="h4" id="I" length="2" orientation="VERTICAL" role="OBSTACLE"/>
+  <vehicle at="f6" id="J" length="3" orientation="HORIZONTAL" role="OBSTACLE"/>
+</board>
