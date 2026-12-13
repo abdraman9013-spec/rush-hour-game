@@ -5,9 +5,8 @@
 **Neptun:** QDYO46
 
 Command-line **board editor + two-player game** (human vs machine) on a static **N×M** grid.  
-This year’s game: **Rush Hour** with two opposing hero cars.
+Game: **Rush Hour** with two opposing hero cars.
 
-There is **no website / localhost UI**. You demo it in a terminal with Maven.
 
 ## What the lecturer asked — where it lives
 
