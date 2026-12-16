@@ -1,7 +1,5 @@
 # Oral defence — Abdramane Abakar Goudja (QDYO46)
 
-If I cannot explain my program, I get **0 points**. This file is my rehearsal script.
-
 ## Short intro (about 30 seconds)
 
 Corridor Clash is my BPI1116 project: a terminal two-player Rush Hour on a **6×12** grid. The default level has **two hero cars on different rows** and **eight** obstacle trucks/cars. I play Hero **A** (exit **east** on **row 3**); the machine owns Hero **B** (exit **west** on **row 4**). Either side may slide **any** vehicle. The machine lists every legal one-turn slide and picks one **uniformly at random**. I load levels from **txt, xml, or json**, edit the board in the CLI, and save boards in a local **H2** database.
